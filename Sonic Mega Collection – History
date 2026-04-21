@@ -1,0 +1,10 @@
+{
+  "name": "Sonic Mega Collection – History",
+  "description": "The music used in the History section of Sonic Mega Collection.",
+  "author": "AmeliaHansford",
+  "version": "v1.0",
+  "manifest_version": 2,
+  "music": true,
+  "ignore": [],
+  "mappings": {}
+}
